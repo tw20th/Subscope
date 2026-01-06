@@ -1,0 +1,38 @@
+=== Subscope observers daily: Tue Jan  6 19:48:34 JST 2026 ===
+[env] node=/Users/watanabe_tomoki/.nvm/versions/node/v20.19.5/bin/node
+[env] pnpm=/Users/watanabe_tomoki/.nvm/versions/node/v20.19.5/bin/pnpm
+[env] node_version=v20.19.5
+[env] pnpm_version=10.0.0
+>>> (timeout 120s) /Users/watanabe_tomoki/.nvm/versions/node/v20.19.5/bin/pnpm tsx src/runOnce.ts
+=== Events ===
+┌─────────┐
+│ (index) │
+├─────────┤
+└─────────┘
+<<< done
+>>> /Users/watanabe_tomoki/.nvm/versions/node/v20.19.5/bin/pnpm tsx src/saveSnapshotsToFirestore.ts
+Saved 5 snapshots to Firestore.
+<<< done
+>>> /Users/watanabe_tomoki/.nvm/versions/node/v20.19.5/bin/pnpm tsx src/saveEventsToFirestore.ts
+No events to save. (data/events.json is empty or missing)
+<<< done
+=== done: Tue Jan  6 19:48:53 JST 2026 ===
+=== Subscope observers daily: Tue Jan  6 20:05:50 JST 2026 ===
+[env] node=/Users/watanabe_tomoki/.nvm/versions/node/v20.19.5/bin/node
+[env] pnpm=/Users/watanabe_tomoki/.nvm/versions/node/v20.19.5/bin/pnpm
+[env] node_version=v20.19.5
+[env] pnpm_version=10.0.0
+>>> (timeout 120s) /Users/watanabe_tomoki/.nvm/versions/node/v20.19.5/bin/pnpm tsx src/runOnce.ts
+=== Events ===
+┌─────────┐
+│ (index) │
+├─────────┤
+└─────────┘
+<<< done
+>>> /Users/watanabe_tomoki/.nvm/versions/node/v20.19.5/bin/pnpm tsx src/saveSnapshotsToFirestore.ts
+Saved 5 snapshots to Firestore.
+<<< done
+>>> /Users/watanabe_tomoki/.nvm/versions/node/v20.19.5/bin/pnpm tsx src/saveEventsToFirestore.ts
+No events to save. (data/events.json is empty or missing)
+<<< done
+=== done: Tue Jan  6 20:06:09 JST 2026 ===
